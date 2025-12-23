@@ -1,0 +1,33 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv-ndna/
+
+# Build / dist garbage
+build/
+dist/
+*.egg-info/
+
+# Generic caches
+.cache/
+.hf_home/
+.huggingface/
+
+# VS Code settings (optional; keep if you don't care)
+.vscode/
+
+# Run/output artifacts
+debug_plots_*/
+logs/
+unwanted/
+collapse_runs_multi/**/model/

@@ -1,0 +1,1 @@
+python -m scripts.run_method5_squad_all_models --n_squad 2500 --max_len 256 --batch_size 2 --tokens_per_ex 64
